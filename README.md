@@ -18,52 +18,68 @@
 ## <samp style="color:#316192;">sobre mim</samp>
 
 <samp>
-estudante de ciência da computação (7º período) e <strong>desenvolvedor backend em evolução</strong>.  
-atuo como estagiário em <strong>desenvolvimento backend php (magento)</strong>, com foco em <strong>lógica, apis rest, arquitetura e integrações</strong>.  
-trabalho com <strong>java (spring boot), php, mysql/postgresql e versionamento com git</strong>.  
-também desenvolvo aplicações mobile com <strong>react native + expo</strong>, sempre buscando evoluir como backend developer criando sistemas seguros e escaláveis.
+estudante de ciência da computação (8º período) e <strong>desenvolvedor de software</strong>.
+
+atualmente atuo como <strong>estagiário em desenvolvimento de software na Avanti Digital Commerce</strong>, participando da evolução de grandes operações de e-commerce utilizando <strong>VTEX IO, FastStore, React e TypeScript</strong>.
+
+tenho experiência no desenvolvimento de <strong>soluções para web, desktop e dispositivos móveis</strong>, utilizando <strong>TypeScript, React, Electron, React Native, Java, Spring Boot, PHP, MySQL e PostgreSQL</strong>. também possuo experiência com integração de APIs, versionamento com <strong>Git</strong> e fluxo de desenvolvimento utilizando <strong>Azure DevOps</strong>.
+
+meu interesse é em arquitetura de software, integrações, performance, experiência do usuário e soluções escaláveis.
 </samp>
+
+---
+
+## <samp style="color:#316192;">experiência</samp>
+
+### Avanti Digital Commerce
+
+**Estagiário em Desenvolvimento de Software**  
+*Mai 2026 - Atual*
+
+- Desenvolvimento e manutenção de aplicações VTEX IO e FastStore
+- Implementação de funcionalidades utilizando React e TypeScript
+- Correção de bugs e melhorias em aplicações de e-commerce
+- Integração com APIs e serviços externos
+- Utilização de Git, Azure DevOps e metodologias ágeis
+- Participação na evolução de grandes operações de comércio eletrônico
 
 ---
 
 ## <samp style="color:#316192;">linguagens e tecnologias</samp>
 
-![php](https://img.shields.io/badge/php-316192?style=for-the-badge&labelColor=000&logo=php&logoColor=white)
+![typescript](https://img.shields.io/badge/typescript-316192?style=for-the-badge&labelColor=000&logo=typescript&logoColor=white)
+![react](https://img.shields.io/badge/react-316192?style=for-the-badge&labelColor=000&logo=react&logoColor=white)
+![vtex io](https://img.shields.io/badge/vtex_io-316192?style=for-the-badge&labelColor=000&logo=vtex&logoColor=white)
+![faststore](https://img.shields.io/badge/faststore-316192?style=for-the-badge&labelColor=000&logo=vtex&logoColor=white)
+![node.js](https://img.shields.io/badge/node.js-316192?style=for-the-badge&labelColor=000&logo=node.js&logoColor=white)
 ![java](https://img.shields.io/badge/java-316192?style=for-the-badge&labelColor=000&logo=openjdk&logoColor=white)
-![javascript](https://img.shields.io/badge/javascript-316192?style=for-the-badge&labelColor=000&logo=javascript&logoColor=white)
 ![spring boot](https://img.shields.io/badge/spring_boot-316192?style=for-the-badge&labelColor=000&logo=springboot&logoColor=white)
-![magento](https://img.shields.io/badge/magento-316192?style=for-the-badge&labelColor=000&logo=magento&logoColor=white)
 ![mysql](https://img.shields.io/badge/mysql-316192?style=for-the-badge&labelColor=000&logo=mysql&logoColor=white)
 ![postgresql](https://img.shields.io/badge/postgresql-316192?style=for-the-badge&labelColor=000&logo=postgresql&logoColor=white)
 ![react native](https://img.shields.io/badge/react_native-316192?style=for-the-badge&labelColor=000&logo=react&logoColor=white)
-![expo](https://img.shields.io/badge/expo-316192?style=for-the-badge&labelColor=000&logo=expo&logoColor=white)
-![html5](https://img.shields.io/badge/html5-316192?style=for-the-badge&labelColor=000&logo=html5&logoColor=white)
-![css3](https://img.shields.io/badge/css3-316192?style=for-the-badge&labelColor=000&logo=css3&logoColor=white)
+![electron](https://img.shields.io/badge/electron-316192?style=for-the-badge&labelColor=000&logo=electron&logoColor=white)
+![azure devops](https://img.shields.io/badge/azure_devops-316192?style=for-the-badge&labelColor=000&logo=azuredevops&logoColor=white)
 ![git](https://img.shields.io/badge/git-316192?style=for-the-badge&labelColor=000&logo=git&logoColor=white)
 ![linux](https://img.shields.io/badge/linux-316192?style=for-the-badge&labelColor=000&logo=linux&logoColor=white)
 
 ---
 
-## <samp style="color:#316192;">repos</samp>
-
-<a href="https://github.com/duraesrobson/clickSOS">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=duraesrobson&repo=clickSOS&border_color=316192&bg_color=0D1117&title_color=316192&text_color=8B949E&icon_color=316192"/>
-</a>
-
-<a href="https://github.com/duraesrobson/avanti-inventory-management">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=duraesrobson&repo=avanti-inventory-management&border_color=316192&bg_color=0D1117&title_color=316192&text_color=8B949E&icon_color=316192"/>
-</a>
-
-<a href="https://github.com/duraesrobson/Forum-Hub-Desafio-Alura">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=duraesrobson&repo=Forum-Hub-Desafio-Alura&border_color=316192&bg_color=0D1117&title_color=316192&text_color=8B949E&icon_color=316192"/>
-</a>
-
-<a href="https://github.com/duraesrobson/LiterAlura">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=duraesrobson&repo=LiterAlura&border_color=316192&bg_color=0D1117&title_color=316192&text_color=8B949E&icon_color=316192"/>
-</a>
+## <samp style="color:#316192;">projetos em destaque</samp>
+<p align="center">
+  <a href="https://github.com/duraesrobson/protegix">
+    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=duraesrobson&repo=protegix&border_color=316192&bg_color=0D1117&title_color=316192&text_color=8B949E&icon_color=316192"/>
+  </a>
+  
+  <a href="https://github.com/duraesrobson/clickSOS">
+    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=duraesrobson&repo=clickSOS&border_color=316192&bg_color=0D1117&title_color=316192&text_color=8B949E&icon_color=316192"/>
+  </a>
+</p>
 
 ---
 
 ## <samp style="color:#316192;">estatísticas</samp>
 
-<img height="192" src="https://github-readme-stats.vercel.app/api/top-langs/?username=duraesrobson&layout=compact&theme=dark&title_color=316192" />
+<p align="center">
+  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=duraesrobson&show_icons=true&theme=dark&title_color=316192&icon_color=316192" />
+  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=duraesrobson&layout=compact&theme=dark&title_color=316192" />
+</p>
